@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customers - AutoCare</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>AutoCare</h2>
+
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="customers.html" class="active">Customers</a></li>
+            <li><a href="appointments.html">Appointments</a></li>
+            <li><a href="repairs.html">Repair Tracking</a></li>
+            <li><a href="price-list.html">Price List</a></li>
+            <li><a href="ai-assistant.html">AI Assistant</a></li>
+        </ul>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <h1>Customers Management</h1>
+
+        <p>Manage all customer information.</p>
+
+
+        
+<!-- CUSTOMER FORM -->
+<div class="customer-form">
+
+    <h2>Add New Customer</h2>
+
+    <form id="customerForm">
+
+        <label for="customerName">Customer Name</label>
+        <input
+            type="text"
+            id="customerName"
+            placeholder="Enter customer name"
+            required
+        >
+
+        <label for="customerPhone">Phone Number</label>
+        <input
+            type="text"
+            id="customerPhone"
+            placeholder="Enter phone number"
+            required
+        >
+
+        <label for="carModel">Car Model</label>
+        <input
+            type="text"
+            id="carModel"
+            placeholder="Enter car model"
+            required
+        >
+
+        <label for="carPlate">Plate Number</label>
+        <input
+            type="text"
+            id="carPlate"
+            placeholder="Enter plate number"
+            required
+        >
+
+        <label for="nextServiceDate">Next Maintenance Date</label>
+        <input
+            type="date"
+            id="nextServiceDate"
+        >
+
+        <button type="submit">Add Customer</button>
+
+    </form>
+
+</div>
+
+        <!-- IMPORT EXCEL -->
+        <div class="customer-form">
+
+            <h2>Import Customers from Excel</h2>
+
+            <p>
+                Select an Excel file to import customer information.
+            </p>
+
+            <input
+                type="file"
+                id="excelFile"
+                accept=".xlsx, .xls"
+            >
+
+            <button type="button" id="importExcelBtn">
+                Import Excel
+            </button>
+
+        </div>
+
+
+        <!-- SEARCH -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchCustomer"
+                placeholder="Search by name, phone, car or plate..."
+            >
+
+        </div>
+
+
+        <!-- CUSTOMERS TABLE -->
+        <div class="table-container">
+
+            <h2>Customers List</h2>
+
+            <table>
+
+                
+<thead>
+    <tr>
+        <th>Customer Name</th>
+        <th>Phone Number</th>
+        <th>Car Model</th>
+        <th>Plate Number</th>
+        <th>Next Maintenance Date</th>
+        <th>Actions</th>
+    </tr>
+</thead>
+
+
+                <tbody id="customersTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <!-- EXCEL LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+    <!-- MAIN JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - AutoCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h2>AutoCare</h2>
+
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="customers.html">Customers</a></li>
+                <li><a href="appointments.html">Appointments</a></li>
+                <li><a href="repairs.html">Repair Tracking</a></li>
+                <li><a href="price-list.html">Price List</a></li>
+                <li><a href="ai-assistant.html">AI Assistant</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+
+            <h1>AI Assistant</h1>
+
+            <div class="customer-form">
+
+                <h2>Ask AutoCare Assistant</h2>
+
+                
+<div id="chatBox">
+    <p><strong>Assistant:</strong> Hello! How can I help you today?</p>
+</div>
+
+<!-- AI APPOINTMENT BOOKING FORM -->
+
+<div class="customer-form" id="aiBookingForm" style="display: none;">
+
+    <h2>Book an Appointment</h2>
+
+    <form id="aiAppointmentForm">
+
+        <input type="text" id="aiCustomerName"
+            placeholder="Customer Name" required>
+
+        <input type="text" id="aiCarModel"
+            placeholder="Car Model" required>
+
+        <input type="date" id="aiAppointmentDate" required>
+
+        <input type="time" id="aiAppointmentTime" required>
+
+        <input type="text" id="aiServiceType"
+            placeholder="Service Type" required>
+
+        <button type="submit">Confirm Appointment</button>
+
+    </form>
+
+</div>
+
+
+                <form id="chatForm">
+
+                    <label>Write your question</label>
+
+                    <input
+                        type="text"
+                        id="userQuestion"
+                        placeholder="Ask about car services..."
+                        required
+                    >
+
+                    <button type="submit">Send</button>
+
+                </form>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

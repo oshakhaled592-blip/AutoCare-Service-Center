@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AutoCare Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>AutoCare</h2>
+
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="customers.html">Customers</a></li>
+                <li><a href="appointments.html">Appointments</a></li>
+                <li><a href="repairs.html">Repair Tracking</a></li>
+                <li><a href="price-list.html">Price List</a></li>
+                <li><a href="ai-assistant.html">AI Assistant</a></li>
+            </ul>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <h1>Dashboard</h1>
+
+            <p>Welcome to AutoCare Service Center Management System</p>
+
+            <!-- Dashboard Cards -->
+            <div class="dashboard-cards">
+
+                <div class="card">
+                    <h3>Total Customers</h3>
+                    <p id="totalCustomers">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Appointments</h3>
+                    <p id="totalAppointments">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Cars Under Repair</h3>
+                    <p id="carsUnderRepair">0</p>
+                </div>
+
+            </div>
+
+            <!-- Welcome Section -->
+            <div class="customer-form">
+
+                <h2>AutoCare Management System</h2>
+
+                <p>
+                    Manage customers, appointments, car repairs,
+                    service prices, and get assistance through
+                    our AI Assistant.
+                </p>
+
+            </div>
+            <!-- Upcoming Appointments -->
+<div class="customer-form">
+
+    <h2>Upcoming Appointments</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Customer</th>
+                <th>Car</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Service</th>
+            </tr>
+        </thead>
+
+        <tbody id="upcomingAppointments">
+        </tbody>
+    </table>
+
+</div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,526 @@
+
+/* =====================================
+   GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #1e3a5f;
+    --primary-light: #2f5f91;
+    --blue: #2563eb;
+    --background: #f1f5f9;
+    --white: #ffffff;
+    --text: #334155;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --shadow: 0 4px 15px rgba(15, 23, 42, 0.07);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: linear-gradient(180deg, #1e3a5f, #142c49);
+    color: white;
+    padding: 30px 18px;
+    box-shadow: 3px 0 15px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 45px;
+    font-size: 27px;
+    letter-spacing: 1px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 12px;
+}
+
+.sidebar ul li a {
+    display: block;
+    color: #e2e8f0;
+    text-decoration: none;
+    padding: 14px 16px;
+    border-radius: 9px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+    background: #2563eb;
+    color: white;
+    padding-left: 23px;
+    transform: translateX(3px);
+}
+
+/* Active Sidebar Link */
+
+.sidebar ul li a.active {
+    background-color: #2563eb;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+    overflow-x: auto;
+}
+
+.main-content h1 {
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.main-content > p {
+    color: var(--muted);
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   DASHBOARD CARDS
+===================================== */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: var(--white);
+    padding: 27px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    border: 1px solid #edf1f5;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+}
+
+.card h3 {
+    color: var(--muted);
+    margin-bottom: 18px;
+    font-size: 17px;
+}
+
+.card p {
+    color: var(--blue);
+    font-size: 34px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   DASHBOARD INFORMATION SECTION
+===================================== */
+
+.main-content > div {
+    border-radius: 14px;
+}
+
+.main-content h2 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   FORMS
+===================================== */
+
+.customer-form,
+.customer-list {
+    background: var(--white);
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    border: 1px solid #edf1f5;
+}
+
+.customer-form {
+    max-width: 750px;
+}
+
+.customer-form h2,
+.customer-list h2 {
+    color: var(--primary);
+    margin-bottom: 22px;
+    font-size: 22px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    font-weight: 600;
+    color: var(--text);
+    font-size: 14px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 14px;
+    margin-bottom: 15px;
+    outline: none;
+    background: #fff;
+    color: var(--text);
+    transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+
+/* =====================================
+   TABLES
+===================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead {
+    background: var(--primary);
+    color: white;
+}
+
+th {
+    padding: 16px 13px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+td {
+    padding: 15px 13px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #eff6ff;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =====================================
+   BUTTONS DESIGN
+===================================== */
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 11px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    margin: 4px;
+}
+
+/* Add Button */
+
+form button {
+    background: var(--blue);
+    color: white;
+    min-width: 145px;
+    padding: 13px 22px;
+}
+
+form button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+
+/* Edit Button */
+
+button.edit-btn {
+    background: #f59e0b;
+    color: white;
+}
+
+button.edit-btn:hover {
+    background: #d97706;
+    transform: translateY(-2px);
+}
+
+/* Delete Button */
+
+button.delete-btn {
+    background: #ef4444;
+    color: white;
+}
+
+button.delete-btn:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+}
+
+/* Table Buttons */
+
+table button {
+    min-width: 75px;
+    padding: 9px 13px;
+    font-size: 13px;
+}
+
+/* Button Focus */
+
+button:focus {
+    outline: 3px solid rgba(37, 99, 235, 0.2);
+    outline-offset: 2px;
+}
+
+
+/* =====================================
+   REPAIR STATUS COLORS
+===================================== */
+
+.status-select {
+    width: 150px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+/* Pending */
+
+.status-select.status-pending {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+/* In Progress */
+
+.status-select.status-progress {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+/* Completed */
+
+.status-select.status-completed {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+
+/* =====================================
+   AI ASSISTANT
+===================================== */
+
+#chatBox {
+    background: white;
+    min-height: 280px;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    border: 1px solid #edf1f5;
+}
+
+#chatBox p {
+    padding: 13px 16px;
+    margin-bottom: 12px;
+    background: #eff6ff;
+    border-radius: 10px;
+    line-height: 1.6;
+    color: var(--text);
+}
+
+
+/* =====================================
+   UPCOMING APPOINTMENTS
+===================================== */
+
+#upcomingAppointments {
+    background: white;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .dashboard-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 20px;
+    }
+
+    .sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+
+    .sidebar ul li {
+        margin-bottom: 0;
+    }
+
+    .sidebar ul li a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .main-content {
+        padding: 22px;
+    }
+
+    .main-content h1 {
+        font-size: 27px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .customer-form,
+    .customer-list {
+        padding: 20px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 550px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    table button {
+        min-width: 65px;
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .status-select {
+        width: 130px;
+        font-size: 12px;
+    }
+
+}
+
+/* FIX SIDEBAR AND MAIN CONTENT LAYOUT */
+
+@media screen and (min-width: 769px) {
+
+    .sidebar {
+        position: fixed !important;
+        top: 0;
+        left: 0;
+        width: 220px !important;
+        height: 100vh !important;
+        overflow-y: auto;
+        z-index: 1000;
+    }
+
+    .main-content {
+        margin-left: 240px !important;
+        width: calc(100% - 260px) !important;
+        padding: 30px !important;
+    }
+
+}

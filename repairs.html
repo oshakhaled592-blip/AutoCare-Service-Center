@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Repair Tracking - AutoCare</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>AutoCare</h2>
+
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="customers.html">Customers</a></li>
+                <li><a href="appointments.html">Appointments</a></li>
+                <li><a href="repairs.html">Repair Tracking</a></li>
+                <li><a href="price-list.html">Price List</a></li>
+                <li><a href="ai-assistant.html">AI Assistant</a></li>
+            </ul>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <h1>Repair Tracking</h1>
+
+            <!-- Repair Form -->
+            <div class="customer-form">
+
+                <h2>Add New Repair</h2>
+
+                <form id="repairForm">
+
+                    <label>Customer Name</label>
+                    <input type="text" id="repairCustomer" required>
+
+                    <label>Car Model</label>
+                    <input type="text" id="repairCar" required>
+
+                    <label>Plate Number</label>
+                    <input type="text" id="repairPlate" required>
+
+                    <label>Repair Status</label>
+
+                    <select id="repairStatus" required>
+                        <option value="Pending">Pending</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Completed">Completed</option>
+                    </select>
+
+                    <label>Notes</label>
+                    <input type="text" id="repairNotes">
+
+                    <button type="submit">Add Repair</button>
+
+                </form>
+
+            </div>
+
+            <!-- Repairs Table -->
+            <div class="customer-list">
+
+                <h2>Repairs List</h2>
+
+                <!-- Search Repairs -->
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="searchRepair"
+                        placeholder="Search by customer, car, plate or status..."
+                    >
+                </div>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Customer</th>
+                            <th>Car Model</th>
+                            <th>Plate Number</th>
+                            <th>Status</th>
+                            <th>Notes</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="repairsTable">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Appointments - AutoCare</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>AutoCare</h2>
+
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="customers.html">Customers</a></li>
+                <li><a href="appointments.html">Appointments</a></li>
+                <li><a href="repairs.html">Repair Tracking</a></li>
+                <li><a href="price-list.html">Price List</a></li>
+                <li><a href="ai-assistant.html">AI Assistant</a></li>
+            </ul>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <h1>Appointments</h1>
+
+            <!-- Appointment Form -->
+            <div class="customer-form">
+
+                <h2>Book New Appointment</h2>
+
+                <form id="appointmentForm">
+
+                    <label>Customer Name</label>
+                    <input type="text" id="appointmentCustomer" required>
+
+                    <label>Car Model</label>
+                    <input type="text" id="appointmentCar" required>
+
+                    <label>Appointment Date</label>
+                    <input type="date" id="appointmentDate" required>
+
+                    <label>Appointment Time</label>
+                    <input type="time" id="appointmentTime" required>
+
+                    <label>Service Type</label>
+
+                    <select id="serviceType" required>
+                        <option value="">Select Service</option>
+                        <option value="Oil Change">Oil Change</option>
+                        <option value="Maintenance">Maintenance</option>
+                        <option value="Repair">Repair</option>
+                        <option value="Inspection">Inspection</option>
+                    </select>
+
+                    <button type="submit">Book Appointment</button>
+
+                </form>
+
+            </div>
+
+            <!-- Appointments Table -->
+            <div class="customer-list">
+
+                <h2>Appointments List</h2>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Customer</th>
+                            <th>Car Model</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Service</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="appointmentsTable">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
