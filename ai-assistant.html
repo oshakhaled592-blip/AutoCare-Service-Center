@@ -13,7 +13,9 @@
 
     <div class="container">
 
+        <!-- SIDEBAR -->
         <aside class="sidebar">
+
             <h2>AutoCare</h2>
 
             <ul>
@@ -22,51 +24,59 @@
                 <li><a href="appointments.html">Appointments</a></li>
                 <li><a href="repairs.html">Repair Tracking</a></li>
                 <li><a href="price-list.html">Price List</a></li>
-                <li><a href="ai-assistant.html">AI Assistant</a></li>
+                <li><a href="ai-assistant.html" class="active">AI Assistant</a></li>
             </ul>
+
         </aside>
 
+        <!-- MAIN CONTENT -->
         <main class="main-content">
 
             <h1>AI Assistant</h1>
 
+            <!-- CHAT SECTION -->
             <div class="customer-form">
 
                 <h2>Ask AutoCare Assistant</h2>
 
-                
-<div id="chatBox">
-    <p><strong>Assistant:</strong> Hello! How can I help you today?</p>
-</div>
+                <div id="chatBox">
+                    <p>
+                        <strong>Assistant:</strong>
+                        Hello! How can I help you today?
+                    </p>
+                </div>
 
-<!-- AI APPOINTMENT BOOKING FORM -->
+                <!-- AI APPOINTMENT BOOKING FORM -->
+                <div class="customer-form"
+                    id="aiBookingForm"
+                    style="display: none;">
 
-<div class="customer-form" id="aiBookingForm" style="display: none;">
+                    <h2>Book an Appointment</h2>
 
-    <h2>Book an Appointment</h2>
+                    <form id="aiAppointmentForm">
 
-    <form id="aiAppointmentForm">
+                        <input type="text" id="aiCustomerName"
+                            placeholder="Customer Name" required>
 
-        <input type="text" id="aiCustomerName"
-            placeholder="Customer Name" required>
+                        <input type="text" id="aiCarModel"
+                            placeholder="Car Model" required>
 
-        <input type="text" id="aiCarModel"
-            placeholder="Car Model" required>
+                        <input type="date" id="aiAppointmentDate" required>
 
-        <input type="date" id="aiAppointmentDate" required>
+                        <input type="time" id="aiAppointmentTime" required>
 
-        <input type="time" id="aiAppointmentTime" required>
+                        <input type="text" id="aiServiceType"
+                            placeholder="Service Type" required>
 
-        <input type="text" id="aiServiceType"
-            placeholder="Service Type" required>
+                        <button type="submit">
+                            Confirm Appointment
+                        </button>
 
-        <button type="submit">Confirm Appointment</button>
+                    </form>
 
-    </form>
+                </div>
 
-</div>
-
-
+                <!-- CHAT FORM -->
                 <form id="chatForm">
 
                     <label>Write your question</label>
@@ -81,6 +91,61 @@
                     <button type="submit">Send</button>
 
                 </form>
+
+            </div>
+
+            <!-- API GET SECTION -->
+            <div class="customer-form">
+
+                <h2>API Users</h2>
+
+                <p>Load sample users from an external API.</p>
+
+                <button type="button" onclick="loadAPIUsers()">
+                    Load Users
+                </button>
+
+                <div id="apiUsers">
+                    <p>Click Load Users to display API data.</p>
+                </div>
+
+            </div>
+
+            <!-- API POST SECTION -->
+            <div class="customer-form">
+
+                <h2>Send Customer Data to API</h2>
+
+                <form id="apiCustomerForm">
+
+                    <input
+                        type="text"
+                        id="apiCustomerName"
+                        placeholder="Customer Name"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        id="apiCustomerPhone"
+                        placeholder="Customer Phone"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        id="apiCarModel"
+                        placeholder="Car Model"
+                        required
+                    >
+
+                    <button type="submit">
+                        Send Customer Data
+                    </button>
+
+                </form>
+
+                <div id="apiPostResult"></div>
 
             </div>
 

@@ -38,57 +38,64 @@
         <p>Manage all customer information.</p>
 
 
-        
-<!-- CUSTOMER FORM -->
-<div class="customer-form">
+        <!-- CUSTOMER FORM -->
+        <div class="customer-form">
 
-    <h2>Add New Customer</h2>
+            <h2>Add New Customer</h2>
 
-    <form id="customerForm">
+            <form id="customerForm">
 
-        <label for="customerName">Customer Name</label>
-        <input
-            type="text"
-            id="customerName"
-            placeholder="Enter customer name"
-            required
-        >
+                <label for="customerName">Customer Name</label>
 
-        <label for="customerPhone">Phone Number</label>
-        <input
-            type="text"
-            id="customerPhone"
-            placeholder="Enter phone number"
-            required
-        >
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter customer name"
+                    required
+                >
 
-        <label for="carModel">Car Model</label>
-        <input
-            type="text"
-            id="carModel"
-            placeholder="Enter car model"
-            required
-        >
+                <label for="customerPhone">Phone Number</label>
 
-        <label for="carPlate">Plate Number</label>
-        <input
-            type="text"
-            id="carPlate"
-            placeholder="Enter plate number"
-            required
-        >
+                <input
+                    type="text"
+                    id="customerPhone"
+                    placeholder="Enter phone number"
+                    required
+                >
 
-        <label for="nextServiceDate">Next Maintenance Date</label>
-        <input
-            type="date"
-            id="nextServiceDate"
-        >
+                <label for="carModel">Car Model</label>
 
-        <button type="submit">Add Customer</button>
+                <input
+                    type="text"
+                    id="carModel"
+                    placeholder="Enter car model"
+                    required
+                >
 
-    </form>
+                <label for="carPlate">Plate Number</label>
 
-</div>
+                <input
+                    type="text"
+                    id="carPlate"
+                    placeholder="Enter plate number"
+                    required
+                >
+
+                <label for="nextServiceDate">
+                    Next Maintenance Date
+                </label>
+
+                <input
+                    type="date"
+                    id="nextServiceDate"
+                >
+
+                <button type="submit">Add Customer</button>
+
+            </form>
+
+        </div>
+
 
         <!-- IMPORT EXCEL -->
         <div class="customer-form">
@@ -131,24 +138,50 @@
 
             <table>
 
-                
-<thead>
-    <tr>
-        <th>Customer Name</th>
-        <th>Phone Number</th>
-        <th>Car Model</th>
-        <th>Plate Number</th>
-        <th>Next Maintenance Date</th>
-        <th>Actions</th>
-    </tr>
-</thead>
-
+                <thead>
+                    <tr>
+                        <th>Customer Name</th>
+                        <th>Phone Number</th>
+                        <th>Car Model</th>
+                        <th>Plate Number</th>
+                        <th>Next Maintenance Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
 
                 <tbody id="customersTable">
 
                 </tbody>
 
             </table>
+
+        </div>
+
+
+        <!-- BACKEND CUSTOMERS -->
+        <div class="customer-form">
+
+            <h2>Customers from Backend</h2>
+
+            <p>
+                Load customer information from AutoCare Backend API.
+            </p>
+
+            <button
+                type="button"
+                onclick="loadBackendCustomers()">
+
+                Load Backend Customers
+
+            </button>
+
+            <div id="backendCustomers">
+
+                <p>
+                    Click the button to load backend customers.
+                </p>
+
+            </div>
 
         </div>
 
